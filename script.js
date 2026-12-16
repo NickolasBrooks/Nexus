@@ -27,7 +27,7 @@
 //
 // 4. Copy the web app URL and paste it below.
 // ============================================================
-const SHEET_ENDPOINT = 'YOUR_APPS_SCRIPT_WEB_APP_URL_HERE';
+const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbw8bBvgeQr1x_yqZ73exmDhMlBIbPoqsujyk1ndKse4msXxOdO-T8mwCEFc8DsuZUw/exec';
 
 // ============================================================
 // Navbar scroll effect
