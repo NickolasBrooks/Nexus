@@ -162,6 +162,11 @@ form.addEventListener('submit', async (e) => {
 
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
 
+    btnLoading.hidden  = true;
+    btnText.hidden     = false;
+    btnText.textContent = 'Sent ✓';
+    submitBtn.style.background = '#16a34a';
+    await new Promise(r => setTimeout(r, 600));
     form.hidden        = true;
     formSuccess.hidden = false;
   } catch {
