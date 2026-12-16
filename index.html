@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NexusAI — AI Solutions for Small Business</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a class="logo" href="#">Nexus<span>AI</span></a>
+      <ul class="nav-links">
+        <li><a href="#solutions">Solutions</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact" class="btn-nav">Get Started Free</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#solutions"    class="mobile-link">Solutions</a>
+    <a href="#how-it-works" class="mobile-link">How It Works</a>
+    <a href="#pricing"      class="mobile-link">Pricing</a>
+    <a href="#contact"      class="mobile-link highlight">Get Started Free</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-eyebrow">AI-powered tools for small business</div>
+      <h1>Your business,<br />built smarter.</h1>
+      <p class="hero-sub">
+        We sit down with small business owners, understand what's slowing them down,
+        and build custom AI-powered tools to fix it — with no upfront cost.
+      </p>
+      <div class="hero-actions">
+        <a href="#contact" class="btn-primary">Book a free consultation</a>
+        <a href="#how-it-works" class="btn-ghost">See how it works</a>
+      </div>
+      <div class="hero-social-proof">
+        <span class="proof-item">Free to get started</span>
+        <div class="proof-divider"></div>
+        <span class="proof-item">Custom built for you</span>
+        <div class="proof-divider"></div>
+        <span class="proof-item">We only win when you do</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTIONS -->
+  <section class="solutions" id="solutions">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">Solutions</p>
+        <h2>Built around your real problems.</h2>
+        <p>These are the challenges we hear most from small business owners — and what we build to solve them.</p>
+      </div>
+
+      <!-- Row 1 -->
+      <div class="solution-row fade-in">
+        <div class="solution-visual">
+          <!-- Automation mockup -->
+          <div class="mockup-window">
+            <div class="mockup-bar">
+              <div class="mockup-dots">
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot green"></div>
+              </div>
+              <span class="mockup-bar-title">Appointment Manager</span>
+            </div>
+            <div class="mockup-body">
+              <div class="task-row">
+                <span class="task-name">Follow-up: John M. — 10am</span>
+                <span class="task-status sent">Sent</span>
+              </div>
+              <div class="task-row">
+                <span class="task-name">Monthly revenue report</span>
+                <span class="task-status done">Done</span>
+              </div>
+              <div class="task-row active-row">
+                <span class="task-name">New booking: Sarah K.</span>
+                <span class="task-status new">New</span>
+              </div>
+              <div class="task-row">
+                <span class="task-name">Reminder: 3pm appointment</span>
+                <span class="task-status pending">Scheduled</span>
+              </div>
+              <div class="task-row">
+                <span class="task-name">Weekly intake summary</span>
+                <span class="task-status done">Done</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="solution-copy">
+          <h3>Stop losing hours to manual work.</h3>
+          <p>Most small businesses spend 15–20 hours a week on tasks that should take minutes — data entry, scheduling, follow-ups, and paperwork that runs on autopilot.</p>
+          <ul class="arrow-list">
+            <li>Automated appointment reminders and rebooking</li>
+            <li>Customer intake that fills itself out</li>
+            <li>Reports and summaries generated automatically</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Row 2 -->
+      <div class="solution-row reverse fade-in">
+        <div class="solution-visual">
+          <!-- Chat mockup -->
+          <div class="mockup-window">
+            <div class="mockup-bar">
+              <div class="mockup-dots">
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot green"></div>
+              </div>
+              <span class="mockup-bar-title">Customer Assistant — Online</span>
+            </div>
+            <div class="chat-body">
+              <div class="chat-bubble customer">What are your hours on Saturday?</div>
+              <div class="chat-bubble bot">We're open Saturday 9am–3pm! Would you like to book an appointment?</div>
+              <div class="chat-bubble customer">Yes — do you have anything around noon?</div>
+              <div class="chat-bubble bot">I have 11:30am and 12:30pm available. Which works best for you?</div>
+              <div class="chat-typing">
+                <span></span><span></span><span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="solution-copy">
+          <h3>Answer every customer, instantly.</h3>
+          <p>Your team spends most of its day answering the same ten questions by phone or email. A custom AI assistant trained on your business handles it 24/7 — so your team doesn't have to.</p>
+          <ul class="arrow-list">
+            <li>Answers FAQs, pricing, and availability around the clock</li>
+            <li>Books appointments and captures leads automatically</li>
+            <li>Escalates to a human only when it truly matters</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Row 3 -->
+      <div class="solution-row fade-in">
+        <div class="solution-visual">
+          <!-- Dashboard mockup -->
+          <div class="mockup-window">
+            <div class="mockup-bar">
+              <div class="mockup-dots">
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot"></div>
+                <div class="mockup-dot green"></div>
+              </div>
+              <span class="mockup-bar-title">Business Insights — Dec 2026</span>
+            </div>
+            <div class="dash-metrics">
+              <div class="dash-metric">
+                <span class="metric-value up">↑ 34%</span>
+                <span class="metric-label">Revenue</span>
+              </div>
+              <div class="dash-metric">
+                <span class="metric-value down">↓ 68%</span>
+                <span class="metric-label">No-shows</span>
+              </div>
+              <div class="dash-metric">
+                <span class="metric-value">4.8★</span>
+                <span class="metric-label">Rating</span>
+              </div>
+            </div>
+            <div class="dash-chart">
+              <div class="bar-wrap"><div class="bar" style="height:40%"></div><span class="bar-label">Jun</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:55%"></div><span class="bar-label">Jul</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:48%"></div><span class="bar-label">Aug</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:72%"></div><span class="bar-label">Sep</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:65%"></div><span class="bar-label">Oct</span></div>
+              <div class="bar-wrap"><div class="bar" style="height:88%"></div><span class="bar-label">Nov</span></div>
+              <div class="bar-wrap"><div class="bar accent" style="height:100%"></div><span class="bar-label">Dec</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="solution-copy">
+          <h3>See clearly what's working.</h3>
+          <p>Making decisions without real-time data is guesswork. We build dashboards and AI-generated summaries that surface the numbers you care about — in plain language, without the spreadsheets.</p>
+          <ul class="arrow-list">
+            <li>Live dashboards tailored to your key metrics</li>
+            <li>Weekly AI-written summaries delivered to your inbox</li>
+            <li>Alerts when something needs your attention</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">The process</p>
+        <h2>From conversation to custom solution.</h2>
+        <p>Simple, transparent, and built around your business — not ours.</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-content">
+            <h3>Tell us your pain points</h3>
+            <p>Book a free, no-pressure call. We listen first — learning how your business operates day-to-day, where the friction is, and what success looks like for you.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-content">
+            <h3>We design a custom solution</h3>
+            <p>Our team maps out a tailored AI-powered application — specific to your industry, your workflows, and your goals. You review and approve before we build anything.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-content">
+            <h3>We build and launch together</h3>
+            <p>We develop and deploy your solution, train your team, and stay on hand to refine it. No jargon, no abandonment — just a partnership that extends past launch day.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-content">
+            <h3>We grow together</h3>
+            <p>Our revenue comes from a small share of each transaction your new tool processes. Your success is our success — we're aligned from day one and have every reason to make it work.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INDUSTRIES -->
+  <section class="industries">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">Who we help</p>
+        <h2>Built for any small business.</h2>
+        <p>We've helped — or are ready to help — businesses across a wide range of industries.</p>
+      </div>
+      <div class="industry-grid fade-in">
+        <div class="industry-pill">🏥 Healthcare &amp; Wellness</div>
+        <div class="industry-pill">🍽️ Restaurants &amp; Cafés</div>
+        <div class="industry-pill">🔧 Home Services</div>
+        <div class="industry-pill">🏋️ Fitness &amp; Gyms</div>
+        <div class="industry-pill">💇 Salons &amp; Spas</div>
+        <div class="industry-pill">⚖️ Legal &amp; Accounting</div>
+        <div class="industry-pill">🏠 Real Estate</div>
+        <div class="industry-pill">🚚 Logistics &amp; Delivery</div>
+        <div class="industry-pill">🛍️ Retail &amp; E-commerce</div>
+        <div class="industry-pill">🎓 Tutoring &amp; Education</div>
+        <div class="industry-pill">🌿 Landscaping</div>
+        <div class="industry-pill">🐾 Pet Services</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="eyebrow">Pricing</p>
+        <h2>We only win when you win.</h2>
+        <p>No upfront build costs. No monthly retainers. We succeed when your business does.</p>
+      </div>
+      <div class="pricing-cards">
+        <div class="pricing-card">
+          <div class="pricing-tier">Discovery</div>
+          <div class="pricing-price">Free</div>
+          <p class="pricing-desc">Start with a free consultation and custom solution proposal. Zero obligation, zero cost.</p>
+          <ul class="pricing-features">
+            <li>1-on-1 strategy call</li>
+            <li>Pain-point analysis</li>
+            <li>Custom solution proposal</li>
+            <li>ROI estimate</li>
+          </ul>
+          <a href="#contact" class="btn-primary">Book my free call</a>
+        </div>
+        <div class="pricing-card featured">
+          <div class="pricing-badge-top">Most popular</div>
+          <div class="pricing-tier">Partnership</div>
+          <div class="pricing-price">Revenue share</div>
+          <p class="pricing-desc">We build your custom application and earn a small percentage of each transaction it processes — no upfront build cost.</p>
+          <ul class="pricing-features">
+            <li>Full custom application</li>
+            <li>Ongoing support &amp; updates</li>
+            <li>Performance monitoring</li>
+            <li>Small % per transaction only</li>
+            <li>No upfront cost</li>
+          </ul>
+          <a href="#contact" class="btn-primary">Get started</a>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-tier">Enterprise</div>
+          <div class="pricing-price">Custom</div>
+          <p class="pricing-desc">For larger operations needing full-scale AI transformation across multiple systems or locations.</p>
+          <ul class="pricing-features">
+            <li>Multi-system integration</li>
+            <li>Dedicated account team</li>
+            <li>Custom contract terms</li>
+            <li>Priority build queue</li>
+          </ul>
+          <a href="#contact" class="btn-ghost">Talk to us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <p class="eyebrow">Let's talk</p>
+          <h2>Book your free consultation.</h2>
+          <p>Tell us about your business and what's slowing you down. We'll reach out within one business day to schedule a call — no sales pressure, just a real conversation.</p>
+          <div class="contact-promise">
+            <div class="promise-item">
+              <span class="promise-icon">🔒</span>
+              <span>Your info is never shared or sold</span>
+            </div>
+            <div class="promise-item">
+              <span class="promise-icon">📅</span>
+              <span>Response within 1 business day</span>
+            </div>
+            <div class="promise-item">
+              <span class="promise-icon">🤝</span>
+              <span>No obligation, ever</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First name</label>
+                <input type="text" id="firstName" name="firstName" placeholder="Jane" required />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last name</label>
+                <input type="text" id="lastName" name="lastName" placeholder="Smith" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Business email</label>
+              <input type="email" id="email" name="email" placeholder="jane@mybusiness.com" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone number <span style="color:var(--text-dim);font-weight:400">(optional)</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" />
+            </div>
+            <div class="form-group">
+              <label for="business">Business name</label>
+              <input type="text" id="business" name="business" placeholder="Smith's Auto Repair" required />
+            </div>
+            <div class="form-group">
+              <label for="industry">Industry</label>
+              <select id="industry" name="industry" required>
+                <option value="">Select your industry…</option>
+                <option>Healthcare &amp; Wellness</option>
+                <option>Restaurants &amp; Food Service</option>
+                <option>Home Services</option>
+                <option>Fitness &amp; Gyms</option>
+                <option>Salons &amp; Spas</option>
+                <option>Legal &amp; Accounting</option>
+                <option>Real Estate</option>
+                <option>Retail &amp; E-commerce</option>
+                <option>Logistics &amp; Delivery</option>
+                <option>Tutoring &amp; Education</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="painPoint">What's your biggest challenge right now?</label>
+              <textarea id="painPoint" name="painPoint" rows="4" placeholder="Describe the problem you'd most like to solve in your business…" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send my request</span>
+              <span class="btn-loading" hidden>Sending…</span>
+            </button>
+          </form>
+          <div class="form-success" id="formSuccess" hidden>
+            <div class="success-icon">✓</div>
+            <h3>We got your message.</h3>
+            <p>Expect to hear from us within one business day. We're looking forward to learning about your business.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="logo" href="#">Nexus<span>AI</span></a>
+        <p>Turning small business challenges into AI-powered opportunities.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#solutions">Solutions</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 NexusAI. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
