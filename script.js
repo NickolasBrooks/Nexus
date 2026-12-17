@@ -27,7 +27,7 @@
 //
 // 4. Copy the web app URL and paste it below.
 // ============================================================
-const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwsXjqVTByiJ7cVYVJV-wvgW3k77HC6nl3iP4uMiki60X9EalqNMh5b4DSrYBJzRiZp/exec';
+const SHEET_ENDPOINT = 'https://script.google.com/macros/s/AKfycbyaT4NUzkFkTTEmJaTaAO3TmbIXCa1uiX6CEC5bJr_t8MC-R3gvCIz2dLfOEMQDN1Nj/exec';
 
 // ============================================================
 // Navbar scroll effect
